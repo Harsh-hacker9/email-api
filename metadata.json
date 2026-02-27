@@ -1,0 +1,5 @@
+{
+  "name": "Enterprise Email System",
+  "description": "A production-ready email communication system with OTP, templates, and analytics.",
+  "requestFramePermissions": []
+}
